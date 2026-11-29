@@ -1,0 +1,44 @@
+# Déploie le site vitrine statique (dossier site/) sur GitHub Pages.
+# - push sur master modifiant site/ ou ce workflow : déploiement automatique
+# - workflow_dispatch : déploiement manuel depuis l'onglet Actions
+# Réglage requis une fois : Settings → Pages → Source : « GitHub Actions ».
+# Le site est généré par site-src/build.py (python3 site-src/build.py) puis commité :
+# aucun build n'est fait en CI, seul site/ est publié (jamais tout le dépôt).
+name: Deploy static content to Pages
+
+on:
+  push:
+    branches: ["master"]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+# Permissions du GITHUB_TOKEN nécessaires au déploiement Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Un seul déploiement à la fois : les runs en file sont remplacés par le plus récent,
+# mais un déploiement en cours n'est jamais annulé.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
