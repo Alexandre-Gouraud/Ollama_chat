@@ -30,6 +30,10 @@ opencode.json
 scripts
 .github
 
+# site vitrine GitHub Pages (hors image)
+site
+site-src
+
 # tests (non necessaires au build standalone)
 tests
 

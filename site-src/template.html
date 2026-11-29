@@ -1,0 +1,481 @@
+<a class="skip-link" href="#main">[[skip]]</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="[[home_rel]]" aria-label="[[brand_aria]]">
+      [[star:nav]]
+      <span class="brand-name">Ollama Chat</span>
+    </a>
+
+    <nav aria-label="[[nav_aria]]">
+<!--S-->
+      <ul class="nav-links" id="nav-links">
+<!--/S-->
+<!--C-->
+      <ul class="nav-links {{ menuClass }}" id="nav-links">
+<!--/C-->
+        <li><a href="[[anchor]]#[[id_features]]">[[nav_features]]</a></li>
+        <li><a href="[[anchor]]#[[id_qs]]">[[nav_qs]]</a></li>
+        <li><a href="[[anchor]]#stack">Stack</a></li>
+        <li><a href="[[anchor]]#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      [[lang_switch]]
+<!--S-->
+      <button class="icon-btn theme-toggle" type="button" data-action="toggleTheme" aria-pressed="true" aria-label="[[theme_label]]">
+<!--/S-->
+<!--C-->
+      <button class="icon-btn theme-toggle" type="button" onClick="{{ toggleTheme }}" aria-pressed="{{ themePressed }}" aria-label="[[theme_label]]">
+<!--/C-->
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+      </button>
+      <a class="gh-btn" href="https://github.com/Alexandre-Gouraud/Ollama_chat" rel="noopener">
+        [[i:github]]
+        <span class="gh-label">GitHub</span>
+<!--S-->
+        <span class="gh-stars"><img src="https://img.shields.io/github/stars/Alexandre-Gouraud/Ollama_chat?style=flat&amp;label=%E2%98%85&amp;labelColor=27272a&amp;color=6d28d9" alt="[[stars_alt]]" width="52" height="20" loading="lazy" decoding="async"></span>
+<!--/S-->
+<!--C-->
+        <span class="gh-stars"><span class="badge-static"><b>★</b><i>stars</i></span></span>
+<!--/C-->
+      </a>
+<!--S-->
+      <button class="icon-btn menu-toggle" type="button" data-action="toggleMenu" aria-expanded="false" aria-controls="nav-links" aria-label="[[menu_label]]">
+<!--/S-->
+<!--C-->
+      <button class="icon-btn menu-toggle" type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-controls="nav-links" aria-label="[[menu_label]]">
+<!--/C-->
+        [[i:menu]]
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="halo halo-a" aria-hidden="true"></div>
+    <div class="halo halo-b" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-star">[[star:hero]]</div>
+      <h1 id="hero-title">[[h1]]</h1>
+      <p class="hero-sub">[[hero_sub]]</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#[[id_qs]]">[[cta_start]] [[i:arrow]]</a>
+        <a class="btn btn-secondary" href="https://github.com/Alexandre-Gouraud/Ollama_chat" rel="noopener">[[i:github]] [[cta_github]]</a>
+      </div>
+      <ul class="hero-badges" aria-label="[[badges_aria]]">
+        <li class="pill"><span class="dot" aria-hidden="true"></span>[[badge_mit]]</li>
+        <li class="pill"><span class="dot" aria-hidden="true"></span>v1.2.0</li>
+        <li class="pill"><span class="dot" aria-hidden="true"></span>Docker</li>
+        <li class="pill"><span class="dot" aria-hidden="true"></span>FR / EN</li>
+      </ul>
+
+      <figure class="window">
+        <div class="window-bar" aria-hidden="true">
+          <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
+          <span class="window-url">localhost:3000/[[lang]]</span>
+          <span class="spacer"></span>
+        </div>
+        <div class="window-media">
+<!--S-->
+          <video muted loop playsinline preload="none" width="1000" height="452" poster="[[base]]assets/img/demo-[[lang]].webp" aria-label="[[demo_alt]]">
+            <source src="[[base]]assets/img/demo-[[lang]].mp4" type="video/mp4">
+            <img src="[[base]]assets/img/demo-[[lang]].webp" width="1000" height="452" alt="[[demo_alt]]">
+          </video>
+<!--/S-->
+<!--C-->
+          <img src="[[demo_src]]" width="1000" height="452" alt="[[demo_alt]]">
+<!--/C-->
+        </div>
+        <figcaption class="sr-only">[[demo_alt]]</figcaption>
+      </figure>
+    </div>
+    <div class="halo halo-c" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===================== Compatible avec ===================== -->
+  <section class="compat" aria-labelledby="compat-title">
+    <h2 class="compat-head" id="compat-title">[[compat_title]]</h2>
+    <div class="marquee">
+      <div class="marquee-track">
+        <ul class="marquee-list">
+          [[chips]]
+        </ul>
+        <ul class="marquee-list" aria-hidden="true">
+          [[chips]]
+        </ul>
+      </div>
+    </div>
+    <p class="compat-note container">[[compat_note]]</p>
+  </section>
+
+  <!-- ===================== Fonctionnalités ===================== -->
+  <section class="section" id="[[id_features]]" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">[[feat_eyebrow]]</span>
+        <h2 id="features-title">[[feat_h2]]</h2>
+        <p class="lead">[[feat_lead]]</p>
+      </div>
+
+      <div class="features-big">
+        <article class="feature reveal">
+          <div class="feature-text">
+            <span class="feature-num grad-text">01</span>
+            <h3>[[f1_title]]</h3>
+            <p>[[f1_desc]]</p>
+            <ul class="check-list">
+              <li>[[i:check]]<span>[[f1_b1]]</span></li>
+              <li>[[i:check]]<span>[[f1_b2]]</span></li>
+              <li>[[i:check]]<span>[[f1_b3]]</span></li>
+              <li>[[i:check]]<span>[[f1_b4]]</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <div class="mock">
+              <div class="msg msg-user">[[m1_user]]</div>
+              <div class="msg msg-ai">
+                <span class="thinking"><i></i><i></i><i></i>[[m1_thinking]]</span>
+                <p>[[m1_answer]]<span class="caret"></span></p>
+              </div>
+              <div class="mock-bar"><span class="grow">[[m1_placeholder]]</span><span class="mock-stop"><i></i>[[m1_stop]]</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <span class="feature-num grad-text">02</span>
+            <h3>[[f2_title]]</h3>
+            <p>[[f2_desc]]</p>
+            <ul class="check-list">
+              <li>[[i:check]]<span>[[f2_b1]]</span></li>
+              <li>[[i:check]]<span>[[f2_b2]]</span></li>
+              <li>[[i:check]]<span>[[f2_b3]]</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <div class="mock">
+              <div class="conv is-active">[[i:message]]<span>[[m2_c1]]</span><span class="edit">[[i:pencil]]</span></div>
+              <div class="conv">[[i:message]]<span>[[m2_c2]]</span></div>
+              <div class="conv">[[i:message]]<span>[[m2_c3]]</span></div>
+              <div class="mock-actions">
+                <span class="mini-chip">[[i:download]][[m2_json]]</span>
+                <span class="mini-chip">[[i:download]][[m2_md]]</span>
+              </div>
+              <div class="sync"><span>localStorage</span>[[i:sync]]<span>MongoDB</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <span class="feature-num grad-text">03</span>
+            <h3>[[f3_title]]</h3>
+            <p>[[f3_desc]]</p>
+            <ul class="check-list">
+              <li>[[i:check]]<span>[[f3_b1]]</span></li>
+              <li>[[i:check]]<span>[[f3_b2]]</span></li>
+              <li>[[i:check]]<span>[[f3_b3]]</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <div class="mock">
+              <div class="flow">
+                <div class="node"><strong>[[m3_browser]]</strong><span>:3000</span></div>
+                [[i:arrow]]
+                <div class="node is-proxy"><strong>Next.js</strong><span>/api/ollama/*</span></div>
+                [[i:arrow]]
+                <div class="node"><strong>Ollama</strong><span>:11434</span></div>
+              </div>
+              <div class="mock-code"><span class="c">[[m3_comment]]</span>
+<span class="k">await</span> fetch(<span class="s">'/api/ollama/api/tags'</span>)</div>
+              <span class="ok-pill">[[i:check]][[m3_ok]]</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <ul class="cards">
+        <li class="card reveal">
+          <div class="card-icon">[[i:palette]]</div>
+          <h3>[[c1_title]]</h3>
+          <p>[[c1_desc]]</p>
+          <ul class="swatches" aria-hidden="true">
+            <li style="background: #8b5cf6"></li><li style="background: #3b82f6"></li><li style="background: #10b981"></li><li style="background: #f59e0b"></li><li style="background: #ef4444"></li><li style="background: #ec4899"></li><li style="background: #06b6d4"></li>
+          </ul>
+        </li>
+        <li class="card reveal">
+          <div class="card-icon">[[i:sliders]]</div>
+          <h3>[[c2_title]]</h3>
+          <p>[[c2_desc]]</p>
+        </li>
+        <li class="card reveal">
+          <div class="card-icon">[[i:globe]]</div>
+          <h3>[[c3_title]]</h3>
+          <p>[[c3_desc]]</p>
+        </li>
+        <li class="card reveal">
+          <div class="card-icon">[[i:access]]</div>
+          <h3>[[c4_title]]</h3>
+          <p>[[c4_desc]]</p>
+        </li>
+        <li class="card reveal">
+          <div class="card-icon">[[i:box]]</div>
+          <h3>[[c5_title]]</h3>
+          <p>[[c5_desc]]</p>
+        </li>
+        <li class="card reveal">
+          <div class="card-icon">[[i:key]]</div>
+          <h3>[[c6_title]]</h3>
+          <p>[[c6_desc]]</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== Démarrage rapide ===================== -->
+  <section class="section" id="[[id_qs]]" aria-labelledby="qs-title" style="padding-top: 0">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">[[qs_eyebrow]]</span>
+        <h2 id="qs-title">[[qs_h2]]</h2>
+        <p class="lead">[[qs_lead]]</p>
+      </div>
+
+      <div class="qs reveal">
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="[[qs_tabs_aria]]">
+<!--S-->
+            <button class="tab" type="button" role="tab" id="tab-docker" aria-controls="panel-docker" aria-selected="true" tabindex="0">[[tab_docker]]</button>
+            <button class="tab" type="button" role="tab" id="tab-local" aria-controls="panel-local" aria-selected="false" tabindex="-1">[[tab_local]]</button>
+<!--/S-->
+<!--C-->
+            <button class="tab" type="button" role="tab" id="tab-docker" aria-controls="panel-docker" aria-selected="{{ dockerSelected }}" onClick="{{ showDocker }}">[[tab_docker]]</button>
+            <button class="tab" type="button" role="tab" id="tab-local" aria-controls="panel-local" aria-selected="{{ localSelected }}" onClick="{{ showLocal }}">[[tab_local]]</button>
+<!--/C-->
+          </div>
+
+<!--S-->
+          <div class="tab-panel" role="tabpanel" id="panel-docker" aria-labelledby="tab-docker" tabindex="0">
+<!--/S-->
+<!--C-->
+          <div class="tab-panel" role="tabpanel" id="panel-docker" aria-labelledby="tab-docker" hidden="{{ dockerHidden }}">
+<!--/C-->
+            <ol class="steps">
+              <li>
+                <p class="step-title">[[d1_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>git clone https://github.com/Alexandre-Gouraud/Ollama_chat.git \
+  &amp;&amp; cd Ollama_chat &amp;&amp; pnpm docker:up:auto</code></pre>
+                  [[copy_btn]]
+                </div>
+                <p class="qs-note">[[d1_note]]</p>
+              </li>
+              <li>
+                <p class="step-title">[[d2_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>docker pull ghcr.io/alexandre-gouraud/ollama_chat:latest</code></pre>
+                  [[copy_btn]]
+                </div>
+                <p class="qs-note">[[d2_note]]</p>
+              </li>
+            </ol>
+          </div>
+
+<!--S-->
+          <div class="tab-panel" role="tabpanel" id="panel-local" aria-labelledby="tab-local" tabindex="0" hidden>
+<!--/S-->
+<!--C-->
+          <div class="tab-panel" role="tabpanel" id="panel-local" aria-labelledby="tab-local" hidden="{{ localHidden }}">
+<!--/C-->
+            <ol class="steps">
+              <li>
+                <p class="step-title">[[l1_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>git clone https://github.com/Alexandre-Gouraud/Ollama_chat.git
+<span class="p">$ </span>cd Ollama_chat
+<span class="p">$ </span>pnpm install</code></pre>
+                  [[copy_btn]]
+                </div>
+              </li>
+              <li>
+                <p class="step-title">[[l2_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>cp .env.example .env</code></pre>
+                  [[copy_btn]]
+                </div>
+                <p class="qs-note">[[l2_note]]</p>
+              </li>
+              <li>
+                <p class="step-title">[[l3_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>ollama serve
+<span class="p">$ </span>ollama pull llama3.2</code></pre>
+                  [[copy_btn]]
+                </div>
+              </li>
+              <li>
+                <p class="step-title">[[l4_title]]</p>
+                <div class="code">
+                  <pre><code><span class="p">$ </span>pnpm dev</code></pre>
+                  [[copy_btn]]
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <aside class="qs-aside" aria-labelledby="req-title">
+          <h3 id="req-title">[[req_title]]</h3>
+          <ul class="req">
+            <li>[[i:check]]<div><strong>Node.js 26+</strong><span>[[req_node]]</span></div></li>
+            <li>[[i:check]]<div><strong>pnpm 12</strong><span><code>npm install -g pnpm@12</code></span></div></li>
+            <li>[[i:check]]<div><strong>Ollama</strong><span>[[req_ollama]]</span></div></li>
+            <li>[[i:check]]<div><strong>Docker</strong><span>[[req_docker]]</span></div></li>
+          </ul>
+          <p class="qs-open">[[i:terminal]]<span>[[qs_open]] <a href="http://localhost:3000" rel="nofollow">http://localhost:3000</a></span></p>
+        </aside>
+      </div>
+      <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ===================== Stack et qualité ===================== -->
+  <section class="section" id="stack" aria-labelledby="stack-title" style="padding-top: 0">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">[[stack_eyebrow]]</span>
+        <h2 id="stack-title">[[stack_h2]]</h2>
+        <p class="lead">[[stack_lead]]</p>
+      </div>
+      <ul class="stack-chips reveal" aria-label="[[stack_aria]]">
+        <li class="chip"><span class="dot" aria-hidden="true"></span>Next.js 16</li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>React 19</li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>TypeScript</li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>Tailwind CSS 4</li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>MongoDB <small>Mongoose 9</small></li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>Docker</li>
+        <li class="chip"><span class="dot" aria-hidden="true"></span>Vitest</li>
+      </ul>
+      <ul class="quality">
+        <li class="card reveal"><div class="card-icon">[[i:branch]]</div><h3>[[q1_title]]</h3><p>[[q1_desc]]</p></li>
+        <li class="card reveal"><div class="card-icon">[[i:shield]]</div><h3>CodeQL</h3><p>[[q2_desc]]</p></li>
+        <li class="card reveal"><div class="card-icon">[[i:scan]]</div><h3>[[q3_title]]</h3><p>[[q3_desc]]</p></li>
+        <li class="card reveal"><div class="card-icon">[[i:eye]]</div><h3>Dependency Review</h3><p>[[q4_desc]]</p></li>
+        <li class="card reveal"><div class="card-icon">[[i:flask]]</div><h3>[[q5_title]]</h3><p>[[q5_desc]]</p></li>
+      </ul>
+      <ul class="badges" aria-label="[[ci_aria]]">
+<!--S-->
+        <li><img src="https://img.shields.io/github/actions/workflow/status/Alexandre-Gouraud/Ollama_chat/ollama-ci.yml?branch=master&amp;label=CI" alt="[[ci_alt]]" width="90" height="20" loading="lazy" decoding="async"></li>
+        <li><img src="https://img.shields.io/github/actions/workflow/status/Alexandre-Gouraud/Ollama_chat/codeql.yml?branch=master&amp;label=CodeQL" alt="[[codeql_alt]]" width="110" height="20" loading="lazy" decoding="async"></li>
+<!--/S-->
+<!--C-->
+        <li class="badge-static"><b>CI</b><i>status</i></li>
+        <li class="badge-static"><b>CodeQL</b><i>status</i></li>
+<!--/C-->
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== Open source ===================== -->
+  <section class="section" id="open-source" aria-labelledby="oss-title" style="padding-top: 0">
+    <div class="container">
+      <div class="oss reveal">
+        <div class="halo halo-a" aria-hidden="true"></div>
+        <div class="halo halo-b" aria-hidden="true"></div>
+        <span class="eyebrow">[[oss_eyebrow]]</span>
+        <h2 id="oss-title">[[oss_h2]]</h2>
+        <p class="lead">[[oss_lead]]</p>
+        <div class="oss-ctas">
+          <a class="btn btn-secondary" href="https://github.com/Alexandre-Gouraud/Ollama_chat" rel="noopener">[[i:github]] GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/Alexandre-Gouraud/Ollama_chat/issues" rel="noopener">[[i:issue]] Issues</a>
+          <a class="btn btn-ghost" href="https://github.com/Alexandre-Gouraud/Ollama_chat/releases" rel="noopener">[[i:tag]] Releases</a>
+        </div>
+        <ul class="badges" aria-label="[[oss_badges_aria]]">
+<!--S-->
+          <li><img src="https://img.shields.io/github/stars/Alexandre-Gouraud/Ollama_chat?style=flat&amp;logo=github" alt="[[stars_alt]]" width="80" height="20" loading="lazy" decoding="async"></li>
+          <li><img src="https://img.shields.io/github/v/release/Alexandre-Gouraud/Ollama_chat" alt="[[release_alt]]" width="96" height="20" loading="lazy" decoding="async"></li>
+          <li><img src="https://img.shields.io/github/license/Alexandre-Gouraud/Ollama_chat" alt="[[license_alt]]" width="78" height="20" loading="lazy" decoding="async"></li>
+<!--/S-->
+<!--C-->
+          <li class="badge-static"><b>stars</b><i>live</i></li>
+          <li class="badge-static"><b>release</b><i>v1.2.0</i></li>
+          <li class="badge-static"><b>license</b><i>MIT</i></li>
+<!--/C-->
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top: 0">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">[[faq_h2]]</h2>
+      </div>
+      <div class="faq reveal">
+        [[faq_items]]
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Besoin de plus ? ===================== -->
+  <section class="more" aria-labelledby="more-title">
+    <div class="container">
+      <div class="more-box">
+        <div>
+          <h2 id="more-title">[[more_h2]]</h2>
+          <p>[[more_text]]</p>
+        </div>
+        <div class="more-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/LibreChat-AI/LibreChat" rel="noopener">[[more_gh]]</a>
+          <a class="text-link" href="https://www.librechat.ai" rel="noopener">librechat.ai</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="[[home_rel]]">[[star:footer]]<span>Ollama Chat</span></a>
+        <p>[[footer_desc]]</p>
+      </div>
+      <nav aria-labelledby="footer-project">
+        <h2 id="footer-project">[[footer_project]]</h2>
+        <ul>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat" rel="noopener">GitHub</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/releases" rel="noopener">Releases</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/commits/master/" rel="noopener">Changelog</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/blob/master/SECURITY.md" rel="noopener">[[footer_security]]</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/blob/master/CONTRIBUTING.md" rel="noopener">[[footer_contrib]]</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-resources">
+        <h2 id="footer-resources">[[footer_resources]]</h2>
+        <ul>
+          <li><a href="https://ollama.com" rel="noopener">Ollama</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/blob/master/[[readme_file]]" rel="noopener">README</a></li>
+          <li><a href="https://github.com/Alexandre-Gouraud/Ollama_chat/pkgs/container/ollama_chat" rel="noopener">[[footer_image]]</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>[[footer_license]] · © 2026 Alexandre Gouraud</p>
+      <nav class="footer-legal" aria-label="[[legal_aria]]">
+        <a href="[[legal_href]]">[[legal_label]]</a>
+        <a href="[[privacy_href]]">[[privacy_label]]</a>
+      </nav>
+      [[lang_switch_footer]]
+    </div>
+  </div>
+</footer>

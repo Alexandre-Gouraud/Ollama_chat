@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Sorties générées localement :
     "coverage/**",
+    // Site vitrine GitHub Pages (statique, hors app Next.js) :
+    "site/**",
   ]),
 ]);
 

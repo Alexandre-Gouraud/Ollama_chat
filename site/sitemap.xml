@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/"/>
+  </url>
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/fr/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/"/>
+  </url>
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/legal/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/legal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/legal/"/>
+  </url>
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/fr/mentions-legales/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/legal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/legal/"/>
+  </url>
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/privacy/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/privacy/"/>
+  </url>
+  <url>
+    <loc>https://alexandre-gouraud.github.io/Ollama_chat/fr/confidentialite/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre-gouraud.github.io/Ollama_chat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexandre-gouraud.github.io/Ollama_chat/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre-gouraud.github.io/Ollama_chat/privacy/"/>
+  </url>
+</urlset>
